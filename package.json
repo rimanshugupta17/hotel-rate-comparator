@@ -1,0 +1,6 @@
+{
+  "name": "hotel-rate-comparator",
+  "private": true,
+  "workspaces": ["apps/api", "apps/web"],
+  "scripts": {"dev:api":"npm run dev -w @hotel-comparator/api", "dev:worker":"npm run worker -w @hotel-comparator/api", "dev:web":"npm run dev -w @hotel-comparator/web", "build":"npm run build -w @hotel-comparator/api && npm run build -w @hotel-comparator/web", "test":"npm run test -w @hotel-comparator/api"}
+}
